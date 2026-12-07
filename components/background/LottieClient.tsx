@@ -1,10 +1,11 @@
-'use client'
-import Lottie from "lottie-react";
+'use client';
+
+import { Lottie } from 'lottie-react';
 
 interface LottieClientProps {
-  animationData: any;
-  height?: number;
-  width?: number;
+  animationData: unknown;
+  height?: number | string;
+  width?: number | string;
   className?: string;
   loop?: boolean;
   autoplay?: boolean;
@@ -16,18 +17,17 @@ export default function LottieClient({
   width,
   className,
   loop = false,
-  autoplay = false
+  autoplay = false,
 }: LottieClientProps) {
-
   if (!animationData) return null;
 
   return (
-    <div style={{ height, width }}>
+    <div style={{ height, width }} className={className}>
       <Lottie
-        animationData={animationData}
-        className={className}
+        src={animationData}
         loop={loop}
         autoplay={autoplay}
+        style={{ width: '100%', height: '100%' }}
       />
     </div>
   );

@@ -94,6 +94,13 @@ Open http://localhost:3000.
 
 You can begin editing the homepage in `app/page.tsx`.
 
+### Firebase configuration
+
+Firebase Auth and Firestore use the `NEXT_PUBLIC_FIREBASE_*` variables from
+`.env.local`. To configure another environment, copy
+[`.env.example`](./.env.example) to `.env.local` and fill in the values from
+your Firebase project settings. Keep `.env.local` out of version control.
+
 ## � Updating the project
 
 ### Update dependencies (safe)
